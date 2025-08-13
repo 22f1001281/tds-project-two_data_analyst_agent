@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+matplotlib
+duckdb
+pyarrow
+httpx
+python-multipart
+requests
+openai
